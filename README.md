@@ -1,14 +1,17 @@
-# Olá, eu sou Levi Gomes da Silva Freires! 👋
+# Olá, eu sou Levi Gomes da Silva Freires!
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, desenvolvedor em formação e tenho interesse em **desenvolvimento seguro**. Sou entusiasta de tecnologia e estou sempre em busca de aprimorar meus conhecimentos.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, desenvolvedor em formação e tenho interesse em **desenvolvimento seguro**. Sou entusiasta de tecnologia e estou sempre em busca de aprimorar meus conhecimentos e desenvolver novas habilidades.
 
-## 💻 Minha Stack
+## 💻 Conhecimentos e Estudos
 
-Atualmente, estou estudando:
+Durante minha formação acadêmica, tive contato com diferentes áreas da tecnologia, incluindo:
 
-* **Java**
-* **Design profissional**
-* **GitHub**
+* **Python** — Lógica de programação e desenvolvimento de aplicações.
+* **Desenvolvimento Front-end** — Estruturação e desenvolvimento de páginas web.
+* **Algoritmos e Pensamento Computacional** — Fundamentos da lógica e resolução de problemas.
+* **Modelagem de Banco de Dados** — Modelagem e organização de dados.
+* **Git e GitHub** — Controle de versão e gerenciamento de projetos.
+* **Java** — Em aprendizado.
 
 ## 🔐 Interesses
 
@@ -22,19 +25,20 @@ Tenho interesse nas seguintes áreas:
 
 ## 📂 Meus Projetos
 
-Confira alguns dos projetos que estou desenvolvendo:
+Confira alguns dos projetos que desenvolvi durante minha formação:
 
-* **Projeto 1** — Breve descrição do projeto.
-* **Projeto 2** — Breve descrição do projeto.
-* **Projeto 3** — Breve descrição do projeto.
+* **Projeto de Desenvolvimento 1** — Aplicação desenvolvida em Python para gerar relatórios de notas de estudantes, utilizando conceitos básicos de programação e manipulação de dados.
 
 ## 🚀 Objetivos
 
-Meu objetivo é continuar aprimorando minhas habilidades em **desenvolvimento de software**, adquirir experiência prática e aprofundar meus conhecimentos em **segurança e tecnologia**.
+Meu objetivo é continuar evoluindo como desenvolvedor, aprimorando minhas habilidades em programação, desenvolvendo projetos práticos e aprofundando meus conhecimentos em **desenvolvimento de software e segurança da informação**.
+
+Busco construir uma base sólida em tecnologia, aprender novas ferramentas e aplicar boas práticas no desenvolvimento de soluções.
 
 > "Sempre aprendendo, desenvolvendo e evoluindo."
 
 ## 📫 Contato
+
 
 * [GitHub](https://github.com/)
 * [LinkedIn](https://www.linkedin.com/in/levi-freires/)
